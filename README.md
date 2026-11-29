@@ -14,8 +14,8 @@
 I'm finishing an MS CS, Intelligent Systems at UT Dallas (May 2027) and looking for new grad software engineering roles. I've built compilers, storage engines, agent systems and apps that people use.
 
 - Software engineering intern at Capital One (2026), where I built a network automation platform on AWS that schedules Ansible playbooks across 3,400+ devices
-- Full stack intern at Fidelity Investments (2025), where I built hybrid semantic and lexical search used by 500+ internal developers; earlier, intern at Investamark
-- HackUTD Director (2026), leading a 45-person team that ran the largest 24-hour collegiate hackathon in North America for 1,200+ hackers
+- Software engineering intern at Fidelity Investments (2025), where I built hybrid semantic and lexical search used by 500+ internal developers
+- HackUTD Director (December 2025 to December 2026), leading a 45-person team that ran the largest 24-hour collegiate hackathon in North America for 1,200+ hackers
 - 10x hackathon winner, with prizes at PennApps, HackUTA, HackSMU, TAMUhack, HackUPC, HackTheChains, HackFin, RowdyHacks and HackTX
 - B.S. in Computer Science from UT Dallas, Magna Cum Laude, CS Honors, National Merit Finalist
 - Outside of code I coach hackathons for MLH and take [photos](https://unsplash.com/@veermickey) (1.3M+ views on Unsplash)
@@ -24,7 +24,7 @@ I'm finishing an MS CS, Intelligent Systems at UT Dallas (May 2027) and looking 
 
 | Project | What it does | Built with |
 | --- | --- | --- |
-| [Veer](https://github.com/veermshah/veer) | A programming language where LLM contexts are typed, linear values, so the compiler can check KV-cache memory, prefill cost and numeric error before anything runs | Rust |
+| [Lumvar](https://lumvar.veermickey.com) | A programming language for AI agents whose compiler rejects prompt-injection flows to privileged tools and proves KV-cache memory and token cost before anything runs | Rust |
 | [Adaptrees](https://github.com/veermshah/Adaptrees) | A C++20 B+tree for variable-length keys, based on the SIGMOD 2025 paper "B-Trees Are Back", with up to 2x faster inserts than a textbook B+tree | C++ |
 | [ProofSnap](https://github.com/veermshah/proofsnap) | Take a photo of a handwritten proof and get every step checked in Lean 4 | TypeScript, Lean 4 |
 | [Wander](https://github.com/veermshah/hackthenorth) | Indoor navigation for blind and low-vision travelers, with a voice guide, 3D mapping and deterministic routing (Hack the North 2026) | Swift, ARKit, FastAPI |
