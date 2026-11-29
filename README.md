@@ -5,17 +5,20 @@
 [![Website](https://img.shields.io/badge/veermickey.com-111827?style=for-the-badge&logo=googlechrome&logoColor=white)](https://www.veermickey.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/veermickeyshah/)
 [![Devpost](https://img.shields.io/badge/Devpost-003E54?style=for-the-badge&logo=devpost&logoColor=white)](https://devpost.com/veermickey)
+[![Email](https://img.shields.io/badge/veermickey@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:veermickey@gmail.com)
 [![Unsplash](https://img.shields.io/badge/Unsplash-000000?style=for-the-badge&logo=unsplash&logoColor=white)](https://unsplash.com/@veermickey)
 
 </div>
 
 ## About me
 
-I'm finishing an MS CS, Intelligent Systems at UT Dallas (May 2027) and looking for new grad software engineering roles. I've built compilers, storage engines, agent systems and apps that people use.
+I'm finishing an MS CS, Intelligent Systems at UT Dallas (May 2027) and looking for new grad software engineering roles, mostly in AI and ML infrastructure. I like building the pieces underneath LLM apps, like compilers, schedulers, storage engines and evaluation harnesses.
+
+Right now I'm working on [Lumvar](https://lumvar.veermickey.com), a language whose compiler rejects prompt-injection flows before an agent runs, and [Agent Hijack Lab](https://github.com/veermshah/agent-hijack-lab), which trains an RL attacker to find prompt injections against open coding agents and then trains a guard model on the attacks it finds.
 
 - Software engineering intern at Capital One (2026), where I built a network automation platform on AWS that schedules Ansible playbooks across 3,400+ devices
 - Software engineering intern at Fidelity Investments (2025), where I built hybrid semantic and lexical search used by 500+ internal developers
-- HackUTD Director (December 2025 to December 2026), leading a 45-person team that ran the largest 24-hour collegiate hackathon in North America for 1,200+ hackers
+- HackUTD Director (December 2025 to December 2026), leading a 45-person team that ran one of the largest student-run hackathons in the US for 1,200+ hackers
 - 10x hackathon winner, with prizes at PennApps, HackUTA, HackSMU, TAMUhack, HackUPC, HackTheChains, HackFin, RowdyHacks and HackTX
 - B.S. in Computer Science from UT Dallas, Magna Cum Laude, CS Honors, National Merit Finalist
 - Outside of code I coach hackathons for MLH and take [photos](https://unsplash.com/@veermickey) (1.3M+ views on Unsplash)
@@ -24,11 +27,11 @@ I'm finishing an MS CS, Intelligent Systems at UT Dallas (May 2027) and looking 
 
 | Project | What it does | Built with |
 | --- | --- | --- |
-| [Lumvar](https://lumvar.veermickey.com) | A programming language for AI agents whose compiler rejects prompt-injection flows to privileged tools and proves KV-cache memory and token cost before anything runs | Rust |
-| [Adaptrees](https://github.com/veermshah/Adaptrees) | A C++20 B+tree for variable-length keys, based on the SIGMOD 2025 paper "B-Trees Are Back", with up to 2x faster inserts than a textbook B+tree | C++ |
-| [ProofSnap](https://github.com/veermshah/proofsnap) | Take a photo of a handwritten proof and get every step checked in Lean 4 | TypeScript, Lean 4 |
+| [Lumvar](https://github.com/veermshah/veer) | A programming language for AI agents whose compiler rejects prompt-injection flows to privileged tools and proves KV-cache memory and token cost before anything runs. [Docs](https://lumvar.veermickey.com) | Rust |
+| [kaggle-agent](https://github.com/veermshah/kaggle-agent) | An autonomous agent for Kaggle competitions. It freezes validation folds, runs experiments on a GPU worker pool, ranks them by cross-validation, and submits only after a human approves. [Write-up](https://www.veermickey.com/projects/kaggle-agent/) | Python, LightGBM, XGBoost, Optuna |
+| [Cambrian](https://github.com/veermshah/Cambrian) | A swarm of DeFi trading agents on Solana and Base where losing agents are killed and profitable ones reproduce with mutated strategies. [Write-up](https://www.veermickey.com/projects/cambrian/) | Go, Postgres, Redis |
+| [Adaptrees](https://github.com/veermshah/Adaptrees) | A C++20 B+tree for variable-length keys, based on the SIGMOD 2025 paper "B-Trees Are Back", with up to 2x faster inserts than a textbook B+tree. [Write-up](https://www.veermickey.com/projects/adaptrees/) | C++ |
 | [Wander](https://github.com/veermshah/hackthenorth) | Indoor navigation for blind and low-vision travelers, with a voice guide, 3D mapping and deterministic routing (Hack the North 2026) | Swift, ARKit, FastAPI |
-| [Cambrian](https://github.com/veermshah/Cambrian) | A swarm of DeFi trading agents on Solana and Base where losing agents are killed and profitable ones reproduce with mutated strategies | Go |
 | [FireLens](https://github.com/veermshah/CS4485-Capstone) | Building-level wildfire damage assessment from satellite imagery, with an interactive map and chat assistant (UT Dallas capstone) | TypeScript, Gemini |
 | [QuantumLoans](https://github.com/veermshah/QuantumLoans) | Overcollateralized crypto lending with live loan health tracking. Won the Fintech Challenge at HackFin 2024 | JavaScript |
 
