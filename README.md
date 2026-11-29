@@ -48,3 +48,7 @@ Backend and data: PostgreSQL, MySQL, MongoDB, Redis, Kafka, Flask, FastAPI, Node
 Frontend and mobile: React, Next.js, React Native, Svelte, Flutter
 
 AI and ML: PyTorch, TensorFlow, scikit-learn, Hugging Face, LangChain, RAG, FAISS, vector search
+
+---
+
+<sub>All of my green squares on my contribution graph are auto-generated for fun by a script, not real activity.</sub>
