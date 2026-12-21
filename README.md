@@ -2,11 +2,13 @@
 
 ![header](https://capsule-render.vercel.app/api?type=waving&color=0:F8FAFC,50:FFFFFF,100:E5E7EB&height=200&section=header&text=Veer%20Shah&fontSize=52&fontColor=111827&fontAlignY=38&desc=Software%20Engineer%20%7C%20MS%20CS%2C%20Intelligent%20Systems%20%40%20UT%20Dallas&descAlignY=60&descSize=18&descColor=4B5563)
 
-[![Website](https://img.shields.io/badge/veermickey.com-111827?style=for-the-badge&logo=googlechrome&logoColor=white)](https://www.veermickey.com)
+[![Website](https://img.shields.io/badge/veermshah.com-111827?style=for-the-badge&logo=googlechrome&logoColor=white)](https://www.veermshah.com)
+[![Blog](https://img.shields.io/badge/Blog-374151?style=for-the-badge&logo=rss&logoColor=white)](https://blog.veermshah.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/veermickeyshah/)
 [![Devpost](https://img.shields.io/badge/Devpost-003E54?style=for-the-badge&logo=devpost&logoColor=white)](https://devpost.com/veermickey)
 [![Email](https://img.shields.io/badge/veermickey@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:veermickey@gmail.com)
 [![Unsplash](https://img.shields.io/badge/Unsplash-000000?style=for-the-badge&logo=unsplash&logoColor=white)](https://unsplash.com/@veermickey)
+[![Hugging Face](https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)](https://huggingface.co/veermshah)
 
 </div>
 
@@ -27,15 +29,15 @@ Right now I'm working on [Lumvar](https://lumvar.veermickey.com), a language who
 
 | Project | What it does | Built with |
 | --- | --- | --- |
-| [Lumvar](https://github.com/veermshah/veer) | A programming language for AI agents whose compiler rejects prompt-injection flows to privileged tools and proves KV-cache memory and token cost before anything runs. [Docs](https://lumvar.veermickey.com) | Rust |
-| [kaggle-agent](https://github.com/veermshah/kaggle-agent) | An autonomous agent for Kaggle competitions. It freezes validation folds, runs experiments on a GPU worker pool, ranks them by cross-validation, and submits only after a human approves. [Write-up](https://www.veermickey.com/projects/kaggle-agent/) | Python, LightGBM, XGBoost, Optuna |
-| [Cambrian](https://github.com/veermshah/Cambrian) | A swarm of DeFi trading agents on Solana and Base where losing agents are killed and profitable ones reproduce with mutated strategies. [Write-up](https://www.veermickey.com/projects/cambrian/) | Go, Postgres, Redis |
-| [Adaptrees](https://github.com/veermshah/Adaptrees) | A C++20 B+tree for variable-length keys, based on the SIGMOD 2025 paper "B-Trees Are Back", with up to 2x faster inserts than a textbook B+tree. [Write-up](https://www.veermickey.com/projects/adaptrees/) | C++ |
+| [Lumvar](https://github.com/veermshah/lumvar) | A programming language for AI agents whose compiler rejects prompt-injection flows to privileged tools and proves KV-cache memory and token cost before anything runs. [Docs](https://lumvar.veermickey.com) | Rust |
+| [kaggle-agent](https://github.com/veermshah/kaggle-agent) | An autonomous agent for Kaggle competitions. It freezes validation folds, runs experiments on a GPU worker pool, ranks them by cross-validation, and submits only after a human approves. [Write-up](https://www.veermshah.com/projects/kaggle-agent/) | Python, LightGBM, XGBoost, Optuna |
+| [Cambrian](https://github.com/veermshah/Cambrian) | A swarm of DeFi trading agents on Solana and Base where losing agents are killed and profitable ones reproduce with mutated strategies. [Write-up](https://www.veermshah.com/projects/cambrian/) | Go, Postgres, Redis |
+| [Adaptrees](https://github.com/veermshah/Adaptrees) | A C++20 B+tree for variable-length keys, based on the SIGMOD 2025 paper "B-Trees Are Back", with up to 2x faster inserts than a textbook B+tree. [Write-up](https://www.veermshah.com/projects/adaptrees/) | C++ |
 | [Wander](https://github.com/veermshah/hackthenorth) | Indoor navigation for blind and low-vision travelers, with a voice guide, 3D mapping and deterministic routing (Hack the North 2026) | Swift, ARKit, FastAPI |
 | [FireLens](https://github.com/veermshah/CS4485-Capstone) | Building-level wildfire damage assessment from satellite imagery, with an interactive map and chat assistant (UT Dallas capstone) | TypeScript, Gemini |
 | [QuantumLoans](https://github.com/veermshah/QuantumLoans) | Overcollateralized crypto lending with live loan health tracking. Won the Fintech Challenge at HackFin 2024 | JavaScript |
 
-More projects and write-ups are on [veermickey.com](https://www.veermickey.com).
+More projects and write-ups are on [veermshah.com](https://www.veermshah.com).
 
 ## Skills
 
